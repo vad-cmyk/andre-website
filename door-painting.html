@@ -68,17 +68,25 @@
       <span class="wordmark">Vision<b>Decorators</b></span>
     </a>
     <nav class="nav-links" aria-label="Primary">
-      <a href="index.html">Home</a>
-      <a href="door-painting.html" aria-current="page">Door Painting</a>
-      <a href="lime-wash-painting.html">Lime Wash</a>
-      <a href="general-painting.html">General Painting</a>
-      <a href="gallery.html">Gallery</a>
-      <a href="contact.html">Contact</a>
+      <a href="index.html" data-i18n="nav.home">Home</a>
+      <a href="door-painting.html" aria-current="page" data-i18n="nav.door">Door Painting</a>
+      <a href="lime-wash-painting.html" data-i18n="nav.limewash">Lime Wash</a>
+      <a href="general-painting.html" data-i18n="nav.general">General Painting</a>
+      <a href="gallery.html" data-i18n="nav.gallery">Gallery</a>
+      <a href="contact.html" data-i18n="nav.contact">Contact</a>
     </nav>
+    <div class="switch-group" role="group" aria-label="Choose your region and language">
+      <a href="uk.html" class="switch-btn" data-region="uk">UK</a>
+      <a href="portugal.html" class="switch-btn" data-region="portugal">Portugal</a>
+      <a href="usa.html" class="switch-btn" data-region="usa">USA</a>
+      <span class="switch-divider" aria-hidden="true"></span>
+      <button type="button" class="switch-btn" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" class="switch-btn" data-lang="pt" aria-pressed="false">PT</button>
+    </div>
     <div class="nav-actions">
       <a href="mailto:office@vision-decorators.com" class="nav-cta">
         <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
-        Email us
+        <span data-i18n="nav.emailUs">Email us</span>
       </a>
       <button type="button" class="nav-toggle" data-nav-toggle aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -87,13 +95,24 @@
   </div>
 </header>
 <div class="mobile-menu" id="mobile-menu" data-mobile-menu>
-  <a href="index.html">Home</a>
-  <a href="door-painting.html" aria-current="page">Door Painting</a>
-  <a href="lime-wash-painting.html">Lime Wash Painting</a>
-  <a href="general-painting.html">General Painting</a>
-  <a href="gallery.html">Gallery</a>
-  <a href="contact.html">Contact</a>
-  <a href="mailto:office@vision-decorators.com" class="!text-gold font-semibold">Email us</a>
+  <a href="index.html" data-i18n="nav.home">Home</a>
+  <a href="door-painting.html" aria-current="page" data-i18n="nav.door">Door Painting</a>
+  <a href="lime-wash-painting.html" data-i18n="footer.limewash">Lime Wash Painting</a>
+  <a href="general-painting.html" data-i18n="nav.general">General Painting</a>
+  <a href="gallery.html" data-i18n="nav.gallery">Gallery</a>
+  <a href="contact.html" data-i18n="nav.contact">Contact</a>
+  <div class="switch-group-mobile">
+    <span class="switch-label">Region</span>
+    <a href="uk.html" class="switch-btn" data-region="uk">UK</a>
+    <a href="portugal.html" class="switch-btn" data-region="portugal">Portugal</a>
+    <a href="usa.html" class="switch-btn" data-region="usa">USA</a>
+  </div>
+  <div class="switch-group-mobile">
+    <span class="switch-label">Language</span>
+    <button type="button" class="switch-btn" data-lang="en" aria-pressed="false">English</button>
+    <button type="button" class="switch-btn" data-lang="pt" aria-pressed="false">Português</button>
+  </div>
+  <a href="mailto:office@vision-decorators.com" class="!text-gold font-semibold" data-i18n="nav.emailUs">Email us</a>
 </div>
 
 <main id="main">
@@ -103,11 +122,11 @@
   <div class="container relative z-10 py-20 md:py-28">
     <div class="grid lg:grid-cols-2 gap-14 items-center">
       <div class="on-dark">
-        <p class="pill mb-6">Door Painting</p>
-        <h1 class="h1 font-display mb-6">The first thing anyone sees of your house.</h1>
-        <p class="lede max-w-md mb-9">A front door takes more weather and more handling than almost anything else on the outside of your home. We prep it properly and finish it so it stays smooth and glossy — not just for the first six months.</p>
+        <p class="pill mb-6" data-i18n="nav.door">Door Painting</p>
+        <h1 class="h1 font-display mb-6" data-i18n="door.h1">The first thing anyone sees of your house.</h1>
+        <p class="lede max-w-md mb-9" data-i18n="door.lede">A front door takes more weather and more handling than almost anything else on the outside of your home. We prep it properly and finish it so it stays smooth and glossy — not just for the first six months.</p>
         <div class="flex flex-wrap gap-4">
-          <a href="mailto:office@vision-decorators.com" class="btn btn-gold">Email us</a>
+          <a href="mailto:office@vision-decorators.com" class="btn btn-gold" data-i18n="nav.emailUs">Email us</a>
         </div>
       </div>
       <div class="brush-reveal aspect-[4/5] card-floating">
@@ -124,29 +143,29 @@
 <section class="bg-canvas py-24 md:py-32">
   <div class="container">
     <div class="max-w-lg mb-14 reveal">
-      <p class="eyebrow mb-3">What's included</p>
-      <h2 class="h2 font-display">Prep is most of the job.</h2>
+      <p class="eyebrow mb-3" data-i18n="door.includedEyebrow">What's included</p>
+      <h2 class="h2 font-display" data-i18n="door.includedH2">Prep is most of the job.</h2>
     </div>
     <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
       <div class="reveal reveal-delay-1">
         <div class="font-display text-gold-deep text-3xl mb-3">01</div>
-        <h3 class="h4 font-display mb-2">Rub down &amp; strip</h3>
-        <p class="text-stone">Old flaking coats keyed back or stripped, timber checked for rot and made good before anything else happens.</p>
+        <h3 class="h4 font-display mb-2" data-i18n="door.step1Title">Rub down &amp; strip</h3>
+        <p class="text-stone" data-i18n="door.step1Body">Old flaking coats keyed back or stripped, timber checked for rot and made good before anything else happens.</p>
       </div>
       <div class="reveal reveal-delay-2">
         <div class="font-display text-gold-deep text-3xl mb-3">02</div>
-        <h3 class="h4 font-display mb-2">Fill &amp; prime</h3>
-        <p class="text-stone">Joints and dents filled, bare timber or metal primed so the topcoats have something solid to hold onto.</p>
+        <h3 class="h4 font-display mb-2" data-i18n="door.step2Title">Fill &amp; prime</h3>
+        <p class="text-stone" data-i18n="door.step2Body">Joints and dents filled, bare timber or metal primed so the topcoats have something solid to hold onto.</p>
       </div>
       <div class="reveal reveal-delay-3">
         <div class="font-display text-gold-deep text-3xl mb-3">03</div>
-        <h3 class="h4 font-display mb-2">Colour match</h3>
-        <p class="text-stone">Any brand or shade — Farrow &amp; Ball, Little Greene, or matched from a sample — sprayed or brushed to your preference.</p>
+        <h3 class="h4 font-display mb-2" data-i18n="door.step3Title">Colour match</h3>
+        <p class="text-stone" data-i18n="door.step3Body">Any brand or shade — Farrow &amp; Ball, Little Greene, or matched from a sample — sprayed or brushed to your preference.</p>
       </div>
       <div class="reveal reveal-delay-4">
         <div class="font-display text-gold-deep text-3xl mb-3">04</div>
-        <h3 class="h4 font-display mb-2">Weatherproof topcoats</h3>
-        <p class="text-stone">Two full topcoats in an exterior-grade finish, so it holds its gloss and colour through a Norfolk winter.</p>
+        <h3 class="h4 font-display mb-2" data-i18n="door.step4Title">Weatherproof topcoats</h3>
+        <p class="text-stone" data-i18n="door.step4Body">Two full topcoats in an exterior-grade finish, so it holds its gloss and colour through a Norfolk winter.</p>
       </div>
     </div>
   </div>
@@ -157,10 +176,10 @@
   <div class="container">
     <div class="flex flex-wrap items-end justify-between gap-6 mb-14 reveal">
       <div class="max-w-lg">
-        <p class="eyebrow mb-3">Recent doors</p>
-        <h2 class="h2 font-display">A few we've finished lately.</h2>
+        <p class="eyebrow mb-3" data-i18n="door.recentEyebrow">Recent doors</p>
+        <h2 class="h2 font-display" data-i18n="door.recentH2">A few we've finished lately.</h2>
       </div>
-      <a href="gallery.html" class="btn btn-outline-ink">See full gallery</a>
+      <a href="gallery.html" class="btn btn-outline-ink" data-i18n="shared.seeFullGallery">See full gallery</a>
     </div>
     <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
       <div class="media-frame aspect-[3/4] no-overlay reveal reveal-delay-1"><img src="assets/img/door/door-01-navy-gloss.jpg" alt="Navy gloss front door with brass letterbox, Norwich" loading="lazy" decoding="async"></div>
@@ -177,7 +196,7 @@
   <div class="container">
     <figure class="card max-w-2xl mx-auto p-10 text-center reveal">
       <svg class="quote-mark mx-auto mb-5" viewBox="0 0 34 26" aria-hidden="true"><path d="M2 16C2 8 7 3 14 2M20 16C20 8 25 3 32 2"/></svg>
-      <blockquote class="text-ink text-lg mb-6">"Had our front door done in Farrow &amp; Ball Hague Blue — they colour-matched it perfectly and it's still glossy two years on. Turned up when they said they would, which shouldn't be rare but is."</blockquote>
+      <blockquote class="text-ink text-lg mb-6" data-i18n="home.testimonial1">"Had our front door done in Farrow &amp; Ball Hague Blue — they colour-matched it perfectly and it's still glossy two years on. Turned up when they said they would, which shouldn't be rare but is."</blockquote>
       <figcaption class="text-sm"><span class="font-semibold text-ink">Sarah M.</span><span class="text-stone"> — Thorpe St Andrew</span></figcaption>
     </figure>
   </div>
@@ -186,11 +205,11 @@
 <!-- ================= CONTACT CTA ================= -->
 <section class="bg-ink grain">
   <div class="container relative z-10 py-24 text-center on-dark">
-    <p class="eyebrow mb-4">Get in touch</p>
-    <h2 class="h2 font-display mb-6 max-w-2xl mx-auto">Ready to get your door done?</h2>
-    <p class="lede max-w-lg mx-auto mb-10">Covering Norwich and the wider Norfolk area. Email us with a few details and we'll get back to you.</p>
+    <p class="eyebrow mb-4" data-i18n="shared.ctaEyebrow">Get in touch</p>
+    <h2 class="h2 font-display mb-6 max-w-2xl mx-auto" data-i18n="door.ctaH2">Ready to get your door done?</h2>
+    <p class="lede max-w-lg mx-auto mb-10" data-i18n="shared.ctaLedeUk">Covering Norwich and the wider Norfolk area. Email us with a few details and we'll get back to you.</p>
     <div class="flex flex-wrap justify-center gap-4">
-      <a href="mailto:office@vision-decorators.com" class="btn btn-gold">Email us</a>
+      <a href="mailto:office@vision-decorators.com" class="btn btn-gold" data-i18n="nav.emailUs">Email us</a>
     </div>
   </div>
 </section>
@@ -207,26 +226,26 @@
         </svg>
         <span class="wordmark">Vision<b>Decorators</b></span>
       </div>
-      <p class="text-sm text-white/60 max-w-xs">Painting and decorating across Norwich &amp; Norfolk. 3+ years trading, 100+ jobs completed.</p>
+      <p class="text-sm text-white/60 max-w-xs" data-i18n="footer.tagline">Painting and decorating across Norwich &amp; Norfolk. 3+ years trading, 100+ jobs completed.</p>
     </div>
     <div class="col-links">
-      <p class="text-xs font-semibold tracking-widest uppercase text-white/50 mb-4">Services</p>
+      <p class="text-xs font-semibold tracking-widest uppercase text-white/50 mb-4" data-i18n="footer.servicesHeading">Services</p>
       <ul class="space-y-3 text-sm text-white/75">
-        <li><a href="door-painting.html">Door Painting</a></li>
-        <li><a href="lime-wash-painting.html">Lime Wash Painting</a></li>
-        <li><a href="general-painting.html">General Painting</a></li>
-        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="door-painting.html" data-i18n="nav.door">Door Painting</a></li>
+        <li><a href="lime-wash-painting.html" data-i18n="footer.limewash">Lime Wash Painting</a></li>
+        <li><a href="general-painting.html" data-i18n="nav.general">General Painting</a></li>
+        <li><a href="gallery.html" data-i18n="nav.gallery">Gallery</a></li>
       </ul>
     </div>
     <div class="col-links">
-      <p class="text-xs font-semibold tracking-widest uppercase text-white/50 mb-4">Company</p>
+      <p class="text-xs font-semibold tracking-widest uppercase text-white/50 mb-4" data-i18n="footer.companyHeading">Company</p>
       <ul class="space-y-3 text-sm text-white/75">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
       </ul>
     </div>
     <div>
-      <p class="text-xs font-semibold tracking-widest uppercase text-white/50 mb-4">Get in touch</p>
+      <p class="text-xs font-semibold tracking-widest uppercase text-white/50 mb-4" data-i18n="footer.getInTouchHeading">Get in touch</p>
       <a href="mailto:office@vision-decorators.com" class="block font-display text-xl text-gold mb-3">office@vision-decorators.com</a>
       <p class="text-sm text-white/70">123 Mile Cross Lane</p>
       <p class="text-sm text-white/70">Norwich, NR6 6RQ</p>
@@ -234,17 +253,96 @@
   </div>
   <div class="footer-bottom">
     <div class="container py-6 flex flex-wrap gap-x-6 gap-y-2 items-center justify-between text-xs text-white/50">
-      <p>&copy; <span data-year>2026</span> Vision Decorators. All rights reserved. Fully insured &mdash; public liability cover on every job.</p>
+      <p>&copy; <span data-year>2026</span> <span data-i18n="footer.copyright">Vision Decorators. All rights reserved.</span> <span data-i18n="footer.insured">Fully insured &mdash; public liability cover on every job.</span></p>
       <div class="flex flex-wrap gap-x-6 gap-y-2">
-        <a href="privacy-policy.html" class="hover:text-gold transition-colors">Privacy Policy</a>
-        <a href="terms.html" class="hover:text-gold transition-colors">Terms &amp; Conditions</a>
+        <a href="privacy-policy.html" class="hover:text-gold transition-colors" data-i18n="footer.privacyPolicy">Privacy Policy</a>
+        <a href="terms.html" class="hover:text-gold transition-colors" data-i18n="footer.terms">Terms &amp; Conditions</a>
         <p>Norwich, Norfolk, United Kingdom</p>
       </div>
     </div>
   </div>
 </footer>
 
+
+<!-- ================= EXIT-INTENT POPUP ================= -->
+<div class="popup-overlay" data-popup-overlay aria-hidden="true">
+  <div class="popup-panel" role="dialog" aria-modal="true" aria-labelledby="popup-heading" data-popup-panel>
+    <button type="button" class="popup-close" data-popup-close aria-label="Close">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="popup-header on-dark grain">
+      <p class="eyebrow mb-2" data-i18n="popup.eyebrow">Get in touch</p>
+      <h2 class="h3 font-display mb-2 !text-canvas" id="popup-heading" data-i18n="popup.heading">Get a free quote</h2>
+      <p class="text-sm text-white/70" data-i18n="popup.body">Tell us a little about your job and we will get back to you.</p>
+    </div>
+    <div class="popup-body">
+      <form data-contact-form data-region-default="uk" novalidate>
+        <div data-form-fields class="space-y-6">
+          <div class="grid sm:grid-cols-2 gap-6">
+            <div class="field">
+              <label for="popup-name" data-i18n="form.name">Full name</label>
+              <input type="text" id="popup-name" name="name" required autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="popup-email" data-i18n="form.email">Email</label>
+              <input type="email" id="popup-email" name="email" required autocomplete="email">
+            </div>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-6">
+            <div class="field">
+              <label for="popup-phone"><span data-i18n="form.phone">Phone</span> <span class="text-stone/70 font-normal normal-case" data-i18n="form.optional">(optional)</span></label>
+              <input type="tel" id="popup-phone" name="phone" autocomplete="tel">
+            </div>
+            <div class="field">
+              <label for="popup-region" data-i18n="form.region">Location</label>
+              <select id="popup-region" name="region" required>
+        <option value="uk" selected data-i18n="form.regionOptions.uk">United Kingdom</option>
+        <option value="portugal" data-i18n="form.regionOptions.portugal">Portugal</option>
+        <option value="usa" data-i18n="form.regionOptions.usa">United States</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="popup-service" data-i18n="form.service">Service interested in</label>
+            <select id="popup-service" name="service">
+              <option value="door" data-i18n="form.serviceOptions.door">Door Painting</option>
+              <option value="limewash" data-i18n="form.serviceOptions.limewash">Lime Wash Painting</option>
+              <option value="general" data-i18n="form.serviceOptions.general">General Painting</option>
+              <option value="notsure" data-i18n="form.serviceOptions.notsure">Not sure yet</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="popup-message" data-i18n="form.message">Tell us about the job</label>
+            <textarea id="popup-message" name="message" required data-i18n-placeholder="form.messagePlaceholder" placeholder="What needs doing, roughly when, and where you're based."></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold" data-submit-btn>
+            <span data-submit-label data-i18n="form.submit">Send message</span>
+          </button>
+        </div>
+        <div class="form-feedback form-feedback-success mt-6" data-form-success role="status">
+          <svg class="form-feedback-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#A9803E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+          <div>
+            <p class="font-semibold text-ink" data-i18n="form.successTitle">Message sent</p>
+            <p class="text-stone text-sm" data-i18n="form.successBody">Thanks — we will get back to you shortly.</p>
+          </div>
+        </div>
+        <div class="form-feedback form-feedback-error mt-6" data-form-error role="alert">
+          <svg class="form-feedback-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#b03a2e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+          <div>
+            <p class="font-semibold text-ink" data-i18n="form.errorTitle">Something went wrong</p>
+            <p class="text-stone text-sm" data-error-message data-i18n="form.errorBody">Please try again, or email us directly at office@vision-decorators.com.</p>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
 <script defer src="/_vercel/insights/script.js"></script>
+<script src="assets/i18n/i18n.js"></script>
+<script src="assets/js/switcher.js"></script>
+<script src="assets/js/contact-form.js"></script>
+<script src="assets/js/popup.js"></script>
 <script src="assets/js/main.js"></script>
 </body>
 </html>

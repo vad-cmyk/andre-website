@@ -502,7 +502,7 @@ p { margin: 0 0 1em; }
   font-size: 0.85rem;
   font-weight: 600;
   color: var(--stone);
-  transition: all 0.3s var(--ease-out);
+  transition: border-color 0.3s var(--ease-out), background-color 0.3s var(--ease-out), color 0.3s var(--ease-out);
 }
 .filter-btn:hover { border-color: var(--gold-deep); color: var(--ink); }
 .filter-btn.is-active {
@@ -571,3 +571,164 @@ p { margin: 0 0 1em; }
   width: 64px; height: 2px;
   background: linear-gradient(90deg, var(--gold), transparent);
 }
+
+/* ==========================================================================
+   Header switchers (location / language)
+   ========================================================================== */
+
+.switch-group {
+  display: none;
+  align-items: center;
+  gap: 2px;
+  background: rgba(250, 246, 237, 0.06);
+  border: 1px solid rgba(250, 246, 237, 0.14);
+  border-radius: 999px;
+  padding: 3px;
+}
+@media (min-width: 1180px) {
+  .switch-group { display: inline-flex; }
+}
+.switch-btn {
+  padding: 0.4em 0.75em;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: rgba(250, 246, 237, 0.65);
+  border-radius: 999px;
+  transition: background-color 0.25s var(--ease-out), color 0.25s var(--ease-out);
+  white-space: nowrap;
+}
+.switch-btn:hover { color: var(--canvas); }
+.switch-btn.is-active {
+  background: var(--gold);
+  color: var(--ink);
+}
+.switch-divider {
+  width: 1px;
+  height: 18px;
+  background: rgba(250, 246, 237, 0.16);
+  margin: 0 4px;
+}
+
+/* compact variant used inside the mobile menu */
+.switch-group-mobile {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 14px 24px;
+  border-top: 1px solid rgba(250, 246, 237, 0.08);
+}
+.switch-group-mobile .switch-label {
+  width: 100%;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(250, 246, 237, 0.45);
+  margin-bottom: 2px;
+}
+.switch-group-mobile .switch-btn {
+  border: 1px solid rgba(250, 246, 237, 0.18);
+  color: rgba(250, 246, 237, 0.75);
+}
+.switch-group-mobile .switch-btn.is-active {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--ink);
+}
+
+/* ==========================================================================
+   Popup / modal (exit-intent contact form)
+   ========================================================================== */
+
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(14, 29, 48, 0.72);
+  -webkit-backdrop-filter: blur(3px);
+  backdrop-filter: blur(3px);
+}
+.popup-overlay.is-open { display: flex; }
+
+.popup-panel {
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+  max-height: calc(100vh - 40px);
+  overflow-y: auto;
+  background: var(--canvas);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(var(--shadow-ink), 0.1), 0 40px 80px -24px rgba(var(--shadow-ink), 0.55);
+  opacity: 0;
+  transform: translateY(18px) scale(0.98);
+  transition: opacity 0.4s var(--ease-spring), transform 0.4s var(--ease-spring);
+}
+.popup-overlay.is-open .popup-panel {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+@media (prefers-reduced-motion: reduce) {
+  .popup-panel { transition: opacity 0.001ms; transform: none; }
+}
+
+.popup-close {
+  position: absolute;
+  top: 14px; right: 14px;
+  width: 36px; height: 36px;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: 999px;
+  color: var(--stone);
+  transition: background-color 0.25s var(--ease-out), color 0.25s var(--ease-out);
+  z-index: 1;
+}
+.popup-close:hover { background: var(--plaster); color: var(--ink); }
+
+.popup-header {
+  background: var(--ink);
+  padding: 32px 32px 26px;
+  border-radius: 6px 6px 0 0;
+}
+
+.popup-body { padding: 28px 32px 32px; }
+
+/* ==========================================================================
+   Location pages — regional breakdown cards
+   ========================================================================== */
+
+.location-card {
+  background: var(--canvas);
+  border: 1px solid var(--plaster-2);
+  border-radius: 4px;
+  padding: 1.75rem;
+}
+.location-card h3 { margin-bottom: 0.6em; }
+.location-card ul { color: var(--stone); font-size: 0.92rem; line-height: 1.8; }
+
+/* ==========================================================================
+   Contact form success / error states
+   ========================================================================== */
+
+.form-feedback {
+  display: none;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 1.25rem 1.4rem;
+  border-radius: 4px;
+}
+.form-feedback.is-visible { display: flex; }
+.form-feedback-success {
+  background: rgba(201, 162, 87, 0.1);
+  border: 1px solid rgba(201, 162, 87, 0.35);
+}
+.form-feedback-error {
+  background: rgba(176, 58, 46, 0.08);
+  border: 1px solid rgba(176, 58, 46, 0.3);
+}
+.form-feedback-icon { flex-shrink: 0; margin-top: 2px; }
+
+.btn[disabled] { opacity: 0.6; cursor: not-allowed; pointer-events: none; }

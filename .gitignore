@@ -3,3 +3,4 @@ temporary screenshots/
 brand asset/
 .vercel
 .DS_Store
+.playwright-mcp/

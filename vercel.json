@@ -1,6 +1,6 @@
 {
-  "installCommand": "echo 'static site — no install needed'",
-  "buildCommand": "echo 'static site — no build needed'",
+  "installCommand": "npm install --omit=dev",
+  "buildCommand": "echo 'static site — no build step needed, /api/contact.js is a zero-config Vercel Function'",
   "outputDirectory": ".",
   "headers": [
     {
