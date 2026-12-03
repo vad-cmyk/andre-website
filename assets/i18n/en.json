@@ -10,11 +10,11 @@
     "widerNorfolk": "+ wider Norfolk"
   },
   "door": {
-    "ctaH2": "Ready to get your door done?",
+    "ctaH2": "Ready to get your door or woodwork done?",
     "h1": "The first thing anyone sees of your house.",
     "includedEyebrow": "What's included",
     "includedH2": "Prep is most of the job.",
-    "lede": "A front door takes more weather and more handling than almost anything else on the outside of your home. We prep it properly and finish it so it stays smooth and glossy — not just for the first six months.",
+    "lede": "A front door takes more weather and more handling than almost anything else on the outside of your home — and the same goes for any exterior woodwork, from window frames to fencing and sheds. We prep it properly and finish it so it stays smooth and glossy — not just for the first six months.",
     "recentEyebrow": "Recent doors",
     "recentH2": "A few we've finished lately.",
     "step1Body": "Old flaking coats keyed back or stripped, timber checked for rot and made good before anything else happens.",
@@ -54,7 +54,7 @@
     },
     "service": "Service interested in",
     "serviceOptions": {
-      "door": "Door Painting",
+      "door": "Door & Wood Painting",
       "general": "General Painting",
       "limewash": "Lime Wash Painting",
       "notsure": "Not sure yet"
@@ -98,7 +98,7 @@
   "home": {
     "ctaH2": "Got a job in mind? Let's talk about it.",
     "ctaLede": "Working across the UK, Portugal and the USA. Email us with a few details and we'll get back to you.",
-    "doorBody": "Front doors, back doors, porches — sprayed or hand-finished for a smooth, durable, weatherproof coat that holds its colour.",
+    "doorBody": "Front doors, back doors, porches, and exterior woodwork — sprayed or hand-finished for a smooth, durable, weatherproof coat that holds its colour.",
     "generalBody": "New builds and refurbishments, interior and exterior — walls, ceilings, trim and everything in between.",
     "h1": "Painting and decorating done properly, first time.",
     "lede": "Vision Decorators has spent the last three years painting doors, walls and whole new-builds across the UK, Portugal and the USA — over 100 jobs, all finished the way we'd want it done in our own home.",
@@ -150,7 +150,7 @@
   },
   "nav": {
     "contact": "Contact",
-    "door": "Door Painting",
+    "door": "Door & Wood Painting",
     "emailUs": "Email us",
     "gallery": "Gallery",
     "general": "General Painting",

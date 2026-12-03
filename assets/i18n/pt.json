@@ -10,11 +10,11 @@
     "widerNorfolk": "+ resto de Norfolk"
   },
   "door": {
-    "ctaH2": "Pronto para tratar da sua porta?",
+    "ctaH2": "Pronto para tratar da sua porta ou madeiras exteriores?",
     "h1": "A primeira coisa que qualquer pessoa vê da sua casa.",
     "includedEyebrow": "O que está incluído",
     "includedH2": "A preparação é a maior parte do trabalho.",
-    "lede": "Uma porta de entrada sofre mais com o tempo e o uso do que quase tudo o resto no exterior da sua casa. Preparamo-la devidamente e damos-lhe um acabamento que se mantém liso e brilhante — não apenas nos primeiros seis meses.",
+    "lede": "Uma porta de entrada sofre mais com o tempo e o uso do que quase tudo o resto no exterior da sua casa — e o mesmo se aplica a qualquer madeira exterior, desde caixilhos de janelas a vedações e arrecadações. Preparamo-la devidamente e damos-lhe um acabamento que se mantém liso e brilhante — não apenas nos primeiros seis meses.",
     "recentEyebrow": "Portas recentes",
     "recentH2": "Algumas que terminámos recentemente.",
     "step1Body": "As camadas antigas e descascadas são lixadas ou removidas, a madeira é inspecionada para detetar apodrecimento e reparada antes de mais nada.",
@@ -54,7 +54,7 @@
     },
     "service": "Serviço de interesse",
     "serviceOptions": {
-      "door": "Pintura de Portas",
+      "door": "Pintura de Portas e Madeiras",
       "general": "Pintura Geral",
       "limewash": "Pintura com Cal",
       "notsure": "Ainda não sei"
@@ -98,7 +98,7 @@
   "home": {
     "ctaH2": "Tem um trabalho em mente? Vamos falar sobre ele.",
     "ctaLede": "Trabalhamos no Reino Unido, em Portugal e nos Estados Unidos. Envie-nos um e-mail com alguns detalhes e entraremos em contacto consigo.",
-    "doorBody": "Portas de entrada, portas traseiras, alpendres — aplicação à pistola ou manual para um acabamento liso, durável e resistente às intempéries que mantém a cor.",
+    "doorBody": "Portas de entrada, portas traseiras, alpendres, e madeiras exteriores — aplicação à pistola ou manual para um acabamento liso, durável e resistente às intempéries que mantém a cor.",
     "generalBody": "Construções novas e renovações, interior e exterior — paredes, tetos, remates e tudo o que há pelo meio.",
     "h1": "Pintura e decoração bem feitas, à primeira.",
     "lede": "A Vision Decorators passou os últimos três anos a pintar portas, paredes e construções novas completas no Reino Unido, em Portugal e nos Estados Unidos — mais de 100 trabalhos, todos acabados da forma como gostaríamos que fosse feito na nossa própria casa.",
@@ -150,7 +150,7 @@
   },
   "nav": {
     "contact": "Contacto",
-    "door": "Pintura de Portas",
+    "door": "Pintura de Portas e Madeiras",
     "emailUs": "Envie-nos um e-mail",
     "gallery": "Galeria",
     "general": "Pintura Geral",
